@@ -69,6 +69,7 @@ App 整理当前页面的公开资料与用户问题
 ## 8. 原型与展示
 
 - [Figma 交互原型](https://www.figma.com/proto/jqZlDmAELVzzg0fNbzSDka/Untitled?node-id=0-1&t=ep2tBAi1wqneE82b-1)
+- [Android 0.2.34 试装包](https://github.com/zwjaiuser-rgb/houniao-qikun-showcase/releases/tag/v0.2.34)
 - [项目首页与界面展示](../README.md)
 
 文档基于 2026 年 12 月的 Android 试装版整理。Figma 展示设计方向，实际交互以试装版为准。

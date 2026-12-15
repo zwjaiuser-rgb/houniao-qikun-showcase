@@ -6,6 +6,12 @@
 
 候鸟栖昆是张文菁独立设计与开发的 Android 产品项目，面向在昆明生活或旅居的长者，以及替父母寻找养老服务的子女。项目从原有数字地图出发，将地点探索、机构资料、对比、养老方案和 AI 咨询串成一条可操作的路径。
 
+## 下载 Android 试装包
+
+**[下载 APK｜0.2.34 试装版](https://github.com/zwjaiuser-rgb/houniao-qikun-showcase/releases/download/v0.2.34/houniao-qikun-0.2.34-debug.apk)** · [查看版本说明](https://github.com/zwjaiuser-rgb/houniao-qikun-showcase/releases/tag/v0.2.34)
+
+适用 Android 8.0 及以上设备。下载后在手机上打开 APK，按系统提示允许此次安装。地图与 AI 需要网络；语音识别和朗读还依赖手机系统的对应服务。这是功能试装包，机构收费、余床和联网资料请以机构及发布方的信息为准。
+
 **快速查看：** [Figma 交互原型](https://www.figma.com/proto/jqZlDmAELVzzg0fNbzSDka/Untitled?node-id=0-1&t=ep2tBAi1wqneE82b-1) · [产品需求与实现状态](docs/PRD.md) · [地图](#地图与机构资料) · [小昆-ai](#小昆-ai-与养老方案)
 
 ## 项目概览
@@ -51,7 +57,7 @@
 
 我完成了产品流程、界面设计、Figma 原型、Android 原生实现、地点资料整理和试装验证。技术实现使用 Java、Android 原生界面、本机 SQLite、高德地图 SDK，以及部署在阿里云函数计算上的小昆 AI 服务。
 
-本仓库是**公开展示仓库**，提供产品说明与界面展示；开发仓库、服务端凭据和原始机构资料不公开。作品集与演示录屏整理完成后会补充到这里。
+本仓库是**公开展示仓库**，提供产品说明、界面展示与 Android 试装包；开发仓库、服务端凭据和原始机构资料不公开。作品集与演示录屏整理完成后会补充到这里。
 
 ## 当前边界
 
